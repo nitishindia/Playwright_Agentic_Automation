@@ -1,0 +1,10 @@
+- generic [ref=e446]:
+  - banner [ref=e447]:
+    - generic [ref=e448]:
+      - generic [ref=e449]: GREENKART
+      - link "Get Shortlisted by Recruiters - Take QA Skill Assessments on TechSmartHire" [ref=e450] [cursor=pointer]:
+        - /url: https://techsmarthire.com/
+  - generic [ref=e453]:
+    - text: Here the terms and condition page Click to geo back
+    - link "Home" [ref=e454] [cursor=pointer]:
+      - /url: "#/"
